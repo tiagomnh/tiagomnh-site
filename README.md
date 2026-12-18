@@ -8,7 +8,7 @@ Preview from this directory:
 
 Open http://127.0.0.1:8080. Stop with Ctrl-C.
 
-Pages: `/`, `/photovania/`, `/photovania/support/`, `/photovania/privacy/`, `/fluky/`, `/fluky/support/`, `/fluky/privacy/`.
+Pages: `/`, `/photovania/`, `/photovania/support/`, `/photovania/privacy/`, `/fluky/`, `/fluky/support/`, `/fluky/privacy/`, `/gooften/`, `/gooften/support/`, `/gooften/privacy/`.
 
 Keep the privacy wording and release status current; add the App Store link when available. Keep this website repository separate from the app repository; publish only this repository when ready. Relative URLs support GitHub Pages project hosting. Add the final support and privacy URLs to `AppStore/store-settings.json` only after they are live.
 
