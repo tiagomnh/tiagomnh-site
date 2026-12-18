@@ -20,7 +20,7 @@ jobs:
         run: |
           mkdir _site
           cp index.html style.css screenshots.js _site/
-          cp -R assets photovania fluky _site/
+          cp -R assets photovania fluky gooften _site/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
